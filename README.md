@@ -41,6 +41,8 @@ All 11 vendor pages re-read on 2026-10-04. OptiSigns: the top published tier is 
 
 If you cite the data in an article or report, open an issue or email slevy@mediasignage.com and we will list the piece here (list started October 2026).
 
+- [Digital Signage Software Pricing 2026: Per-Screen Costs](https://smartworkplaceguide.com/buying-guides/digital-signage-software-pricing-2026-per-screen-costs/), Smart Workplace Guide, October 2026 (cites dataset version 2026-10-04).
+
 ## Free plan changelog
 `free_plan_changelog.json` is a dated, append-only log of changes to each vendor's free tier in 2026 (what the vendor's own pricing page said on the date it was read, with the source URL). Entries are appended, never rewritten. Rendered with commentary at https://digitalsignage.com/digital_signage/docs/guides/free-plan-changelog-2026/ . Same license (CC BY 4.0).
 
