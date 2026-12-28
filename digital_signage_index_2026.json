@@ -2,7 +2,7 @@
   "name": "Digital Signage Pricing and Platform Index 2026",
   "publisher": "DigitalSignage.com (MediaSignage Inc.)",
   "license": "CC BY 4.0",
-  "updated": "2026-10-04",
+  "updated": "2026-11-01",
   "method": "Derived entirely from three open datasets this repository publishes: digital_signage_pricing_2026.json (published vendor rates), free_plan_changelog.json (dated, append-only record of free-tier changes) and player_compatibility_matrix_2026.json (native app support by platform), plus digital_signage_cost_per_screen_2026.json from the companion cost repository. Every figure below can be recomputed from those files. No estimates, no survey data.",
   "disclosure": "MediaSignage Inc. operates DigitalSignage.com, which is one of the vendors measured.",
   "corrections": [
@@ -31,6 +31,13 @@
       "what": "DigitalSignage.com Linux reclassified from native app to browser in player_compatibility_matrix_2026.json (no native desktop Linux app today; Linux PCs use the web player in a browser). Linux native apps 8 to 7 of 14 (browser_only 6 to 7); DigitalSignage.com native apps 8 to 7 (browser_only 1 to 2).",
       "sources": [
         "https://digitalsignage.com/digital_signage/docs/guides/digital-signage-player-compatibility-matrix-2026/"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "what": "Monthly re-verification: no list price changed at any of the 11 vendors; dataset version 2026-11-01. Detail added from vendor pages: OptiSigns Enterprise on-premise or private cloud option; Rise Vision business Advanced $156 and Enterprise $180 per display per year; ChannelOS Agency monthly billing $250 and $7.50 per extra screen; platform lists for Yodeck, NoviSign, Rise Vision and PosterBooking; Anthias licence GPLv2 dual with commercial. Index figures unchanged.",
+      "sources": [
+        "https://digitalsignage.com/_html/digital_signage_pricing_2026.html"
       ]
     }
   ],

@@ -4,8 +4,15 @@
   "license": "CC BY 4.0",
   "page": "https://digitalsignage.com/digital_signage/docs/guides/free-plan-changelog-2026/",
   "method": "Each entry records what a vendor's own pricing or plans page said on the date it was read. Entries are appended, never rewritten, so the log shows what was true on any date.",
-  "updated": "2026-10-04",
+  "updated": "2026-11-01",
   "entries": [
+    {
+      "date_observed": "2026-11-01",
+      "vendor": "All 11 vendors",
+      "change": "Re-verified, unchanged: no free plan changed at any of the 11 vendors. DigitalSignage.com 3 screens forever with no ads or watermark; OptiSigns 3 screens with its logo (playlists capped at 30 items and 200 MB, 3 users); PiSignage 2 players; Yodeck 1 screen with Basic features after the 30-day, 5-screen period (an unpriced Enterprise+ tier appeared); ChannelOS 1 screen with a banner plus a 30-second ChannelOS slide about every 2 minutes; PosterBooking 10 screens for 3 months with a watermark (the \"new customers only\" wording is gone from the page); Xibo and Anthias free when self-hosted. ScreenCloud (14-day trial) and NoviSign (30-day trial) still have no permanent free tier.",
+      "free_plan_after": "unchanged",
+      "source": "https://digitalsignage.com/_html/digital_signage_pricing_2026.html"
+    },
     {
       "date_observed": "2026-10-04",
       "vendor": "OptiSigns",
